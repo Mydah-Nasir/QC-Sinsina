@@ -405,7 +405,7 @@ with st.sidebar:
     st.markdown("---")
     
     if client and not error:
-        st.success("✅ Gemini API Connected")
+        st.success("✅ APP STARTED")
     else:
         st.error(f"❌ {error or 'API Not Connected'}")
         st.info("Add to `.streamlit/secrets.toml`:\n`GEMINI_API_KEY = 'your_key'`")
